@@ -1,0 +1,45 @@
+<!-- Alicia Goss - contact.html -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel='stylesheet' href='style.css'>
+<script src='script.js'></script>
+</head>
+<body>
+<header>
+<h1>Contact</h1>
+</header>
+
+<div class='container'>
+<form onsubmit='return validateForm()'>
+<input id='name' type='text' placeholder='Name'><br>
+
+<input type='radio' name='contact'> Email
+<input type='radio' name='contact'> Phone
+
+<br>
+
+<input type='checkbox'> AWS
+<input type='checkbox'> Security
+
+<br>
+
+<select>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<br><br>
+<input type='submit'>
+</form>
+
+<p>
+<a href='mailto:aliciagoss@email.com'>Email</a><br>
+<a href='https://aws.amazon.com'>AWS</a><br>
+<a href='https://www.comptia.org'>CompTIA</a>
+</p>
+</div>
+</body>
+</html>
